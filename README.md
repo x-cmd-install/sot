@@ -14,7 +14,7 @@ x install sot
 
 ## Code insight
 
-Total: **21,140** lines of code across **122** files in the top 5 languages.
+Total: **21,142** lines of code across **123** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **21,140** lines of code across **122** files in the top 5 languages.
 | Json | 4,551 | 0 | 0 | 8 |
 | TypeScript | 1,276 | 121 | 148 | 15 |
 | Css | 835 | 19 | 37 | 1 |
-| Sh | 190 | 19 | 32 | 1 |
+| Svg | 192 | 0 | 0 | 2 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **21,140** lines of code across **122** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v7.0.0` (2026-11-09)
-- **Last commit**: 2026-11-10
+- **Last commit**: 2026-12-05
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **21,140** lines of code across **122** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 40 · **Open PRs**: 0 · **Closed issues**: 12 · **Open issues**: 7 · **Commits**: 140
+- **Releases**: 20 · **Merged PRs**: 40 · **Open PRs**: 0 · **Closed issues**: 12 · **Open issues**: 7 · **Commits**: 141
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-06 | 2 | 10 | 0 | 0 | 1 | 23 |
-| 90d | 2026-09-06 | 2 | 11 | 0 | 0 | 1 | 25 |
-| last180d | 2026-06-08 | 3 | 12 | 0 | 0 | 1 | 27 |
-| 360d | 2025-12-10 | 6 | 19 | 0 | 1 | 1 | 41 |
-| last720d | 2024-12-15 | 17 | 40 | 0 | 12 | 7 | 125 |
+| 30d | 2026-11-06 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-07 | 2 | 9 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-07 | 2 | 11 | 0 | 0 | 1 | 26 |
+| last180d | 2026-06-09 | 3 | 12 | 0 | 0 | 1 | 28 |
+| 360d | 2025-12-11 | 6 | 18 | 0 | 1 | 1 | 41 |
+| last720d | 2024-12-16 | 17 | 40 | 0 | 12 | 7 | 126 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for sot lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:45:15Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:34Z._
