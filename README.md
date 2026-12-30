@@ -48,12 +48,12 @@ Total: **21,142** lines of code across **123** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-30 | 1 | 3 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-30 | 2 | 11 | 0 | 0 | 1 | 24 |
-| last180d | 2026-07-02 | 3 | 12 | 0 | 0 | 1 | 28 |
-| 360d | 2026-01-03 | 5 | 17 | 0 | 0 | 1 | 36 |
-| last720d | 2025-01-08 | 17 | 40 | 0 | 5 | 1 | 125 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-31 | 1 | 3 | 0 | 0 | 0 | 10 |
+| 90d | 2026-10-01 | 2 | 11 | 0 | 0 | 1 | 24 |
+| last180d | 2026-07-03 | 3 | 12 | 0 | 0 | 1 | 28 |
+| 360d | 2026-01-04 | 5 | 17 | 0 | 0 | 1 | 36 |
+| last720d | 2025-01-09 | 17 | 39 | 0 | 5 | 1 | 124 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for sot lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:06:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:04:35Z._
