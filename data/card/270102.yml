@@ -1,0 +1,142 @@
+about:
+  description: "Command-line System Obervation Tool"
+  license: MIT
+  homepage: https://anistark.github.io/sot/
+  head: 4ea4e3e
+  archived: false
+  latestVersion: "v7.1.0"
+  latestRelease: "v7.1.0"
+  latestPrerelease: "v6.0.0"
+  collectedAt: 2027-01-02T06:06:49Z
+timeline:
+  created: 2024-11-21
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 2026-01-17
+popularity:
+  star: 65
+  watcher: 2
+  fork: 3
+  release: 21
+  contributor: 4
+  pullRequest: 48
+  issue: 19
+language:
+  Python: 591276
+  Shell: 10229
+  Just: 9018
+totalBytes: 610523
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 5
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 6
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 8
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 15
+  last90d:
+    since: 2026-10-04
+    release: 3
+    mergedPR: 16
+    openPR: 2
+    closedIssue: 1
+    openIssue: 0
+    commit: 29
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 17
+    openPR: 2
+    closedIssue: 1
+    openIssue: 0
+    commit: 33
+  last360d:
+    since: 2026-01-07
+    release: 6
+    mergedPR: 22
+    openPR: 2
+    closedIssue: 1
+    openIssue: 0
+    commit: 41
+  last720d:
+    since: 2025-01-12
+    release: 17
+    mergedPR: 44
+    openPR: 2
+    closedIssue: 6
+    openIssue: 0
+    commit: 125
+total:
+  release: 21
+  mergedPR: 45
+  openPR: 2
+  closedIssue: 13
+  openIssue: 6
+  commit: 146
+---
+path: /home/runner/.x-repo/github.com/anistark/sot
+collectedAt: 2027-01-02T06:06:49Z
+loc:
+  Python:
+    code: 14513
+    comments: 402
+    blanks: 3351
+    files: 99
+  Json:
+    code: 4551
+    comments: 0
+    blanks: 0
+    files: 8
+  TypeScript:
+    code: 1276
+    comments: 121
+    blanks: 148
+    files: 15
+  Css:
+    code: 835
+    comments: 19
+    blanks: 37
+    files: 1
+  Sh:
+    code: 268
+    comments: 42
+    blanks: 49
+    files: 3
+  Svg:
+    code: 192
+    comments: 0
+    blanks: 0
+    files: 2
+  Toml:
+    code: 72
+    comments: 1
+    blanks: 11
+    files: 1
+  Ini:
+    code: 10
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1392
+    blanks: 463
+    files: 19
+total:
+  code: 21767
+  comments: 1988
+  blanks: 4074
+  files: 149
+---
+
+---
