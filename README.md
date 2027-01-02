@@ -14,11 +14,11 @@ x install sot
 
 ## Code insight
 
-Total: **21,698** lines of code across **126** files in the top 5 languages.
+Total: **21,717** lines of code across **126** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 14,494 | 400 | 3,347 | 99 |
+| Python | 14,513 | 402 | 3,351 | 99 |
 | Json | 4,551 | 0 | 0 | 8 |
 | TypeScript | 1,276 | 121 | 148 | 15 |
 | Css | 835 | 19 | 37 | 1 |
@@ -32,8 +32,8 @@ Total: **21,698** lines of code across **126** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v7.0.0` (2026-11-09)
-- **Last commit**: 2026-12-30
+- **Latest**: `v7.1.0` (2027-01-01)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,29 +42,29 @@ Total: **21,698** lines of code across **126** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 42 · **Open PRs**: 1 · **Closed issues**: 13 · **Open issues**: 6 · **Commits**: 143
+- **Releases**: 21 · **Merged PRs**: 45 · **Open PRs**: 2 · **Closed issues**: 13 · **Open issues**: 6 · **Commits**: 146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 2 | 1 | 0 | 0 | 3 |
-| last60d | 2026-11-02 | 1 | 5 | 1 | 0 | 0 | 12 |
-| 90d | 2026-10-03 | 2 | 13 | 1 | 1 | 0 | 26 |
-| last180d | 2026-07-05 | 3 | 14 | 1 | 1 | 0 | 30 |
-| 360d | 2026-01-06 | 5 | 19 | 1 | 1 | 0 | 38 |
-| last720d | 2025-01-11 | 17 | 41 | 1 | 6 | 0 | 123 |
+| 30d | 2026-12-03 | 1 | 5 | 2 | 0 | 0 | 6 |
+| last60d | 2026-11-03 | 2 | 8 | 2 | 0 | 0 | 15 |
+| 90d | 2026-10-04 | 3 | 16 | 2 | 1 | 0 | 29 |
+| last180d | 2026-07-06 | 4 | 17 | 2 | 1 | 0 | 33 |
+| 360d | 2026-01-07 | 6 | 22 | 2 | 1 | 0 | 41 |
+| last720d | 2025-01-12 | 17 | 44 | 2 | 6 | 0 | 125 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [sot-7.0.0-py3-none-any.whl](https://github.com/anistark/sot/releases/download/v7.0.0/sot-7.0.0-py3-none-any.whl) | 143.9 KiB | `other` |
-| [sot-7.0.0.tar.gz](https://github.com/anistark/sot/releases/download/v7.0.0/sot-7.0.0.tar.gz) | 431.3 KiB | `native/unknown` |
-| [sot-v7.0.0-aarch64.rpm](https://github.com/anistark/sot/releases/download/v7.0.0/sot-v7.0.0-aarch64.rpm) | 10.2 MiB | `other` |
-| [sot-v7.0.0-amd64.deb](https://github.com/anistark/sot/releases/download/v7.0.0/sot-v7.0.0-amd64.deb) | 10.2 MiB | `other` |
-| [sot-v7.0.0-arm64.deb](https://github.com/anistark/sot/releases/download/v7.0.0/sot-v7.0.0-arm64.deb) | 10.2 MiB | `other` |
-| [sot-v7.0.0-x86_64.rpm](https://github.com/anistark/sot/releases/download/v7.0.0/sot-v7.0.0-x86_64.rpm) | 10.2 MiB | `other` |
+| [sot-7.1.0-py3-none-any.whl](https://github.com/anistark/sot/releases/download/v7.1.0/sot-7.1.0-py3-none-any.whl) | 148.1 KiB | `other` |
+| [sot-7.1.0.tar.gz](https://github.com/anistark/sot/releases/download/v7.1.0/sot-7.1.0.tar.gz) | 516.1 KiB | `native/unknown` |
+| [sot-v7.1.0-aarch64.rpm](https://github.com/anistark/sot/releases/download/v7.1.0/sot-v7.1.0-aarch64.rpm) | 38.9 MiB | `other` |
+| [sot-v7.1.0-amd64.deb](https://github.com/anistark/sot/releases/download/v7.1.0/sot-v7.1.0-amd64.deb) | 42.3 MiB | `other` |
+| [sot-v7.1.0-arm64.deb](https://github.com/anistark/sot/releases/download/v7.1.0/sot-v7.1.0-arm64.deb) | 38.8 MiB | `other` |
+| [sot-v7.1.0-x86_64.rpm](https://github.com/anistark/sot/releases/download/v7.1.0/sot-v7.1.0-x86_64.rpm) | 42.4 MiB | `other` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for sot lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:38:14Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:07:09Z._
